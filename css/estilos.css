@@ -1,0 +1,28 @@
+/*Colores, tamaños y tipografía */
+body {
+    background-color: #1a1a1a; /*Fondo oscuro*/
+    color: #e0e0e0; /*Texto gris*/
+    font-family: 'Verdana', sans-serif;
+}
+
+h1 {
+    color: #ff0000; /*Rojo sangre*/
+    font-size: 36px;
+    text-transform: uppercase;
+}
+
+h2, h3 {
+    color: #ffcc00; /*Dorado*/
+    font-size: 24px;
+}
+
+nav a {
+    color: #00ccff; /*Azul hielo*/
+    font-size: 20px;
+    text-decoration: none;
+}
+
+footer {
+    color: #888888;
+    font-size: 12px;
+}
